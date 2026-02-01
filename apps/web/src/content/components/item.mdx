@@ -1,0 +1,60 @@
+<Title content="Item" />
+<Description content="A versatile component for displaying content with media, title, and actions." />
+
+<ComponentPreview name="item-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/item
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="item" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+  Item,
+  ItemContent,
+  ItemTitle,
+  ItemDescription,
+  ItemMedia,
+  ItemActions,
+  ItemGroup,
+  ItemSeparator,
+} from "@/components/ui/item"
+```
+
+```tsx title="Anatomy"
+<Item>
+  <ItemMedia>
+    <Icon />
+  </ItemMedia>
+  <ItemContent>
+    <ItemTitle>Title</ItemTitle>
+    <ItemDescription>Description</ItemDescription>
+  </ItemContent>
+  <ItemActions>
+    <Button>Action</Button>
+  </ItemActions>
+</Item>
+```
+
+## Examples
+
+### Variants
+
+The Item component supports `default`, `outline`, and `muted` variants.
+
+<ComponentPreview name="item-variants-demo" />

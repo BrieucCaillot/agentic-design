@@ -1,0 +1,92 @@
+<Title content="Typography" />
+<Description content="A collection of typography components for consistent text styling." />
+
+<ComponentPreview name="typography-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/typography
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="typography" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+  TypographyH1,
+  TypographyH2,
+  TypographyH3,
+  TypographyH4,
+  TypographyP,
+  TypographyBlockquote,
+  TypographyInlineCode,
+  TypographyLead,
+  TypographyLarge,
+  TypographySmall,
+  TypographyMuted,
+  TypographyList,
+} from "@/components/ui/typography"
+```
+
+## Components
+
+### Headings
+
+```tsx
+<TypographyH1>Heading 1</TypographyH1>
+<TypographyH2>Heading 2</TypographyH2>
+<TypographyH3>Heading 3</TypographyH3>
+<TypographyH4>Heading 4</TypographyH4>
+```
+
+### Paragraph
+
+```tsx
+<TypographyP>
+  This is a paragraph of text.
+</TypographyP>
+```
+
+### Blockquote
+
+```tsx
+<TypographyBlockquote>
+  This is a blockquote.
+</TypographyBlockquote>
+```
+
+### List
+
+```tsx
+<TypographyList>
+  <li>First item</li>
+  <li>Second item</li>
+</TypographyList>
+```
+
+### Inline Code
+
+```tsx
+<TypographyInlineCode>code</TypographyInlineCode>
+```
+
+### Text Variants
+
+```tsx
+<TypographyLead>Lead text for introductions.</TypographyLead>
+<TypographyLarge>Large text for emphasis.</TypographyLarge>
+<TypographySmall>Small text for labels.</TypographySmall>
+<TypographyMuted>Muted text for secondary info.</TypographyMuted>
+```

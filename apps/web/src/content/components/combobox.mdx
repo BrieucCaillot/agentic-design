@@ -1,0 +1,83 @@
+<Title content="Combobox" />
+<Description content="Autocomplete component for selecting items from a list." />
+
+<ComponentLinks
+	links={[
+		{
+			label: "Docs",
+			href: "https://base-ui.com/react/components/combobox",
+		},
+	]}
+/>
+
+<ComponentPreview name="combobox-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/combobox
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="combobox" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+	Combobox,
+	ComboboxChip,
+	ComboboxChips,
+	ComboboxContent,
+	ComboboxEmpty,
+	ComboboxInput,
+	ComboboxItem,
+	ComboboxList,
+	ComboboxTrigger,
+	ComboboxValue,
+} from "@/components/ui/combobox"
+```
+
+```tsx title="Anatomy"
+<Combobox>
+	<ComboboxInput />
+	<ComboboxTrigger />
+	<ComboboxValue />
+	<ComboboxChips>
+		<ComboboxChip />
+	</ComboboxChips>
+	<ComboboxContent>
+		<ComboboxEmpty />
+		<ComboboxList>
+			<ComboboxItem />
+		</ComboboxList>
+	</ComboboxContent>
+</Combobox>
+```
+
+## Examples
+
+### Input inside popup
+
+<ComponentPreview name="combobox-input-inside-popup-demo" />
+
+---
+
+### Multiple
+
+<ComponentPreview name="combobox-multiple-demo" />
+
+---
+
+### Creatable
+
+<ComponentPreview name="combobox-creatable-demo" />

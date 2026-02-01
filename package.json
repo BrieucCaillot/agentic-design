@@ -1,0 +1,30 @@
+{
+	"name": "agentic-design-monorepo",
+	"private": true,
+	"version": "0.0.0",
+	"scripts": {
+		"build": "turbo build",
+		"dev": "turbo dev",
+		"dev:web": "turbo dev --filter=web",
+		"lint": "turbo lint",
+		"format": "turbo format",
+		"clean": "turbo clean && rm -rf node_modules",
+		"type-check": "turbo type-check"
+	},
+	"packageManager": "pnpm@10.26.1",
+	"engines": {
+		"node": ">=20"
+	},
+	"devDependencies": {
+		"@commitlint/cli": "^19.6.1",
+		"@commitlint/config-conventional": "^19.6.0",
+		"git-cz": "^4.9.0",
+		"prettier": "^3.2.5",
+		"turbo": "2.5.3"
+	},
+	"config": {
+		"commitizen": {
+			"path": "./node_modules/git-cz"
+		}
+	}
+}

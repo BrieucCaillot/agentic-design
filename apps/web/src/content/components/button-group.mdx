@@ -1,0 +1,44 @@
+<Title content="Button Group" />
+<Description content="A container for grouping related buttons together." />
+
+<ComponentPreview name="button-group-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/button-group
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="button-group" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import { ButtonGroup, ButtonGroupSeparator, ButtonGroupText } from "@/components/ui/button-group"
+```
+
+```tsx title="Anatomy"
+<ButtonGroup>
+  <Button>Button 1</Button>
+  <Button>Button 2</Button>
+  <Button>Button 3</Button>
+</ButtonGroup>
+```
+
+## Examples
+
+### Vertical
+
+Use the `orientation` prop for vertical layout.
+
+<ComponentPreview name="button-group-vertical-demo" />

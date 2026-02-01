@@ -1,0 +1,40 @@
+<Title content="ASCII Text" />
+<Description content="Displays ASCII art text with optional dynamic generation." />
+
+<ComponentPreview name="ascii-text-generator-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/ascii-text
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="ascii-text" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import { AsciiText } from "@/components/ui/ascii-text"
+```
+
+```tsx title="Anatomy"
+<AsciiText text={ASCII_ART_STRING} />
+```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `string` | Required | The ASCII art text to display |
+| `className` | `string` | - | Additional CSS class names |
+| `ariaLabel` | `string` | - | Accessible label for screen readers |

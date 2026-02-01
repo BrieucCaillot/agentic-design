@@ -1,0 +1,58 @@
+<Title content="Empty" />
+<Description content="A component for displaying empty states when no data is available." />
+
+<ComponentPreview name="empty-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/empty
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="empty" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+  Empty,
+  EmptyHeader,
+  EmptyMedia,
+  EmptyTitle,
+  EmptyDescription,
+  EmptyContent,
+} from "@/components/ui/empty"
+```
+
+```tsx title="Anatomy"
+<Empty>
+  <EmptyHeader>
+    <EmptyMedia>
+      <Icon />
+    </EmptyMedia>
+    <EmptyTitle>Title</EmptyTitle>
+    <EmptyDescription>Description</EmptyDescription>
+  </EmptyHeader>
+  <EmptyContent>
+    <Button>Action</Button>
+  </EmptyContent>
+</Empty>
+```
+
+## Examples
+
+### Outline
+
+Add a dashed border for a more defined container.
+
+<ComponentPreview name="empty-outline-demo" />

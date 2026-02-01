@@ -1,0 +1,112 @@
+<Title content="Phone Input" />
+<Description content="A phone number input with country selection, formatting, and validation." />
+
+<ComponentLinks
+	links={[
+		{
+			label: "Docs",
+			href: "https://catamphetamine.gitlab.io/react-phone-number-input/",
+		},
+	]}
+/>
+
+<ComponentPreview name="phone-input-demo" />
+
+## About
+
+This component was inspired by the [`Phone Input`](https://shadcn-phone-input.vercel.app/) component created by [@omeralpi\_](https://x.com/omeralpi_).
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/phone-input
+```
+</div>
+
+<Steps>
+
+<Step>Install the dependencies.</Step>
+
+```bash title="Terminal"
+npm install react-phone-number-input
+```
+
+<Step>Install internal dependencies.</Step>
+
+<ComponentLinks
+	links={[
+		{
+			label: "Button",
+			href: "https://agentic-design.dev/docs/components/button",
+		},
+		{
+			label: "Command",
+			href: "https://agentic-design.dev/docs/components/command",
+		},
+		{
+			label: "Input",
+			href: "https://agentic-design.dev/docs/components/input",
+		},
+		{
+			label: "Popover",
+			href: "https://agentic-design.dev/docs/components/popover",
+		},
+		{
+			label: "Scroll Area",
+			href: "https://agentic-design.dev/docs/components/scroll-area",
+		},
+	]}
+/>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="phone-input" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import { PhoneInput } from "@/components/ui/phone-input"
+```
+
+```tsx title="Anatomy"
+<PhoneInput />
+```
+
+## Examples
+
+### Default Country
+
+<ComponentPreview name="phone-input-default-country-demo" />
+
+### Internationalization Format
+
+<ComponentPreview name="phone-input-internationalization-demo" />
+
+### Force International Format
+
+<ComponentPreview name="phone-input-international-demo" />
+
+### Force National Format
+
+<ComponentPreview name="phone-input-national-demo" />
+
+### Initial Value Format
+
+<ComponentPreview name="phone-input-initial-value-format-demo" />
+
+### Formatting Value
+
+<ComponentPreview name="phone-input-formatting-value-demo" />
+
+### With Validation
+
+<ComponentPreview name="phone-input-with-validation-demo" />
+
+### Form
+
+<ComponentPreview name="phone-input-form-demo" />

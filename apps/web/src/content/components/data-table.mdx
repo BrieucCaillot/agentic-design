@@ -1,0 +1,134 @@
+<Title content="Data Table" />
+<Description content="A powerful table component with sorting, filtering, pagination, and row selection." />
+
+<ComponentPreview name="data-table-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/data-table
+```
+</div>
+
+<Steps>
+
+<Step>Install the required dependencies.</Step>
+
+```bash title="Terminal"
+npm install @tanstack/react-table
+```
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="data-table" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+	DataTable,
+	DataTableColumnHeader,
+	getSelectColumn,
+} from "@/components/ui/data-table"
+```
+
+```tsx title="Anatomy"
+<DataTable
+	columns={columns}
+	data={data}
+	searchKey="email"
+	searchPlaceholder="Filter emails..."
+/>
+```
+
+## Column Definitions
+
+The Data Table uses TanStack Table's column definitions. Here's an example:
+
+```tsx title="columns.tsx"
+import { ColumnDef } from "@tanstack/react-table"
+import { DataTableColumnHeader, getSelectColumn } from "@/components/ui/data-table"
+
+type Payment = {
+	id: string
+	amount: number
+	status: string
+	email: string
+}
+
+const columns: ColumnDef<Payment>[] = [
+	getSelectColumn<Payment>(),
+	{
+		accessorKey: "status",
+		header: ({ column }) => (
+			<DataTableColumnHeader column={column} title="Status" />
+		),
+	},
+	{
+		accessorKey: "email",
+		header: ({ column }) => (
+			<DataTableColumnHeader column={column} title="Email" />
+		),
+	},
+	{
+		accessorKey: "amount",
+		header: ({ column }) => (
+			<DataTableColumnHeader column={column} title="Amount" />
+		),
+		cell: ({ row }) => {
+			const amount = parseFloat(row.getValue("amount"))
+			const formatted = new Intl.NumberFormat("en-US", {
+				style: "currency",
+				currency: "USD",
+			}).format(amount)
+			return <div className="text-right font-medium">{formatted}</div>
+		},
+	},
+]
+```
+
+## Helper Functions
+
+### getSelectColumn
+
+A helper function to create a select column for row selection:
+
+```tsx
+import { getSelectColumn } from "@/components/ui/data-table"
+
+const columns = [
+	getSelectColumn<YourDataType>(),
+	// ... other columns
+]
+```
+
+### DataTableColumnHeader
+
+A helper component for sortable column headers:
+
+```tsx
+import { DataTableColumnHeader } from "@/components/ui/data-table"
+
+{
+	accessorKey: "email",
+	header: ({ column }) => (
+		<DataTableColumnHeader column={column} title="Email" />
+	),
+}
+```
+
+## Props
+
+### DataTable
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `columns` | `ColumnDef<TData, TValue>[]` | - | The column definitions for the table. |
+| `data` | `TData[]` | - | The data to display in the table. |
+| `searchKey` | `string` | - | The key to use for filtering. |
+| `searchPlaceholder` | `string` | `"Filter..."` | The placeholder text for the search input. |

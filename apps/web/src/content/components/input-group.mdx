@@ -1,0 +1,52 @@
+<Title content="Input Group" />
+<Description content="A component for combining inputs with addons, buttons, and icons." />
+
+<ComponentPreview name="input-group-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/input-group
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="input-group" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+  InputGroup,
+  InputGroupInput,
+  InputGroupTextarea,
+  InputGroupAddon,
+  InputGroupButton,
+  InputGroupText,
+} from "@/components/ui/input-group"
+```
+
+```tsx title="Anatomy"
+<InputGroup>
+  <InputGroupAddon>
+    <Icon />
+  </InputGroupAddon>
+  <InputGroupInput placeholder="Search..." />
+</InputGroup>
+```
+
+## Examples
+
+### With Button
+
+Add a button to the input group.
+
+<ComponentPreview name="input-group-button-demo" />

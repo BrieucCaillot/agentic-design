@@ -1,0 +1,50 @@
+<Title content="Hover Card" />
+<Description content="A card that appears when hovering over a trigger element." />
+
+<ComponentPreview name="hover-card-demo" />
+
+## Installation
+
+<ComponentInstallation>
+<div>
+```bash title="Terminal"
+npx shadcn@latest add @agentic-design/hover-card
+```
+</div>
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="hover-card" />
+
+</Steps>
+</ComponentInstallation>
+
+## Usage
+
+```tsx title="Imports"
+import {
+  HoverCard,
+  HoverCardTrigger,
+  HoverCardContent,
+} from "@/components/ui/hover-card"
+```
+
+```tsx title="Anatomy"
+<HoverCard>
+  <HoverCardTrigger>Hover me</HoverCardTrigger>
+  <HoverCardContent>
+    Content to display on hover.
+  </HoverCardContent>
+</HoverCard>
+```
+
+## Props
+
+### HoverCard
+
+| Prop | Type | Default | Description |
+|------|------|---------|-------------|
+| `openDelay` | `number` | `200` | Delay before card opens (ms) |
+| `closeDelay` | `number` | `300` | Delay before card closes (ms) |

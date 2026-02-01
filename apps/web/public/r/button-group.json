@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group",
+  "dependencies": [],
+  "registryDependencies": ["@agentic-design/button"],
+  "files": [
+    {
+      "path": "ui/button-group.tsx",
+      "content": "\"use client\"\n\nimport { cva, type VariantProps } from \"class-variance-authority\"\nimport * as React from \"react\"\n\nimport { cn } from \"@/lib/utils\"\n\nconst buttonGroupVariants = cva(\"inline-flex\", {\n\tvariants: {\n\t\torientation: {\n\t\t\thorizontal:\n\t\t\t\t\"flex-row [&>*:first-child]:rounded-r-none [&>*:last-child]:rounded-l-none [&>*:not(:first-child):not(:last-child)]:rounded-none [&>*:not(:first-child)]:-ml-px\",\n\t\t\tvertical:\n\t\t\t\t\"flex-col [&>*:first-child]:rounded-b-none [&>*:last-child]:rounded-t-none [&>*:not(:first-child):not(:last-child)]:rounded-none [&>*:not(:first-child)]:-mt-px\",\n\t\t},\n\t},\n\tdefaultVariants: {\n\t\torientation: \"horizontal\",\n\t},\n})\n\ntype ButtonGroupProps = React.ComponentProps<\"div\"> &\n\tVariantProps<typeof buttonGroupVariants>\n\nfunction ButtonGroup({\n\tclassName,\n\torientation,\n\t...props\n}: ButtonGroupProps) {\n\treturn (\n\t\t<div\n\t\t\tdata-slot=\"button-group\"\n\t\t\trole=\"group\"\n\t\t\tclassName={cn(buttonGroupVariants({ orientation, className }))}\n\t\t\t{...props}\n\t\t/>\n\t)\n}\n\nconst buttonGroupSeparatorVariants = cva(\"bg-border shrink-0\", {\n\tvariants: {\n\t\torientation: {\n\t\t\thorizontal: \"w-px\",\n\t\t\tvertical: \"h-px\",\n\t\t},\n\t},\n\tdefaultVariants: {\n\t\torientation: \"vertical\",\n\t},\n})\n\ntype ButtonGroupSeparatorProps = React.ComponentProps<\"div\"> &\n\tVariantProps<typeof buttonGroupSeparatorVariants>\n\nfunction ButtonGroupSeparator({\n\tclassName,\n\torientation,\n\t...props\n}: ButtonGroupSeparatorProps) {\n\treturn (\n\t\t<div\n\t\t\tdata-slot=\"button-group-separator\"\n\t\t\tclassName={cn(buttonGroupSeparatorVariants({ orientation, className }))}\n\t\t\t{...props}\n\t\t/>\n\t)\n}\n\ntype ButtonGroupTextProps = React.ComponentProps<\"span\">\n\nfunction ButtonGroupText({\n\tclassName,\n\t...props\n}: ButtonGroupTextProps) {\n\treturn (\n\t\t<span\n\t\t\tdata-slot=\"button-group-text\"\n\t\t\tclassName={cn(\n\t\t\t\t\"inline-flex items-center justify-center px-3 text-sm font-mono\",\n\t\t\t\tclassName\n\t\t\t)}\n\t\t\t{...props}\n\t\t/>\n\t)\n}\n\nexport { ButtonGroup, ButtonGroupSeparator, ButtonGroupText, buttonGroupVariants }\nexport type { ButtonGroupProps, ButtonGroupSeparatorProps, ButtonGroupTextProps }\n",
+      "type": "registry:ui",
+      "target": ""
+    }
+  ],
+  "type": "registry:ui"
+}
